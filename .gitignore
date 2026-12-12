@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.out
+*.dat
+a.out
+number_guess
